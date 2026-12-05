@@ -7,7 +7,6 @@ categories = ["parsing", "database"]
 edition = "2021"
 authors = ["Marvin Vogt <m@rvinvogt.com>"]
 license = "MIT"
-homepage = "https://github.com/marvinvogt/rpsl-rs"
 repository = "https://github.com/marvinvogt/rpsl-rs"
 readme = "README.md"
 exclude = [".devcontainer", ".github", "doc/benchmark/**", "tests/**"]
